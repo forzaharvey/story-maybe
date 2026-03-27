@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/next"
+    }
+  ],
+  "env": {
+    "NEXT_PUBLIC_DASHSCOPE_API_KEY": "sk-a1083876c2fb406292083d7b262eaa80"
+  }
+}
